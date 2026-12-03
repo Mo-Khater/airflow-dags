@@ -5,7 +5,7 @@ from airflow.sdk import dag, task
 
 
 @dag(
-    dag_id="second_dag_test",
+    dag_id="third_dag_test",
     description="Test multi-task execution and XCom on AWS EKS",
     start_date=datetime(2026, 12, 2, tzinfo=timezone.utc),
     schedule=None,
